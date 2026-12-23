@@ -4,23 +4,23 @@ void main()
 int marks;
 printf("Enter marks:");
 scanf("%d",&marks);
-if(marks>90)
+if(marks>=90)
 {
 printf("Distinction");
 }
-else if(marks>80)
+else if(marks>=80)
 {
 printf("First class");
 }
-else if(marks>70)
+else if(marks>=70)
 {
 printf("Second class");
 }
-else if(marks>60)
+else if(marks>=60)
 {
 printf("Third class");
 }
-else if(marks>50)
+else if(marks>=50)
 {
 printf("Pass");
 }
