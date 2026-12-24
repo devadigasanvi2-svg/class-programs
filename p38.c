@@ -10,6 +10,6 @@ for(j=1;j<=i;j++)
 {
 printf("%d\t",i);
 }
-print("\n");
+printf("\n");
 }
 }
