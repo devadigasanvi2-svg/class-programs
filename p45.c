@@ -1,5 +1,5 @@
 #include<stdio.h>
-void main()
+int main()
 {
 int a[50],i,n,large,small,large_index,small_index;
 printf("Enter the number of elements:");
@@ -23,4 +23,5 @@ small_index=i;
 }
 printf("The smallest element is %d found at %d\n",small,small_index);
 printf("The largest element is %d found at %d\n",large,large_index);
+return 0;
 }
