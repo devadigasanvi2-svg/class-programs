@@ -8,6 +8,7 @@ printf("Enter a string1\n");
 scanf("%s",str1);
 printf("Enter a string2\n");
 scanf("%s",str2);
+k=strcmp(str1,str2);
 if(k==0)
 printf("Strings are same\n");
 else printf("Strings are different\n");
