@@ -19,7 +19,7 @@ else
 {
 for(i=0;str1[i]!='\0';i++)
 {
-if(str1[i]=str2[i])
+if(str1[i]!=str2[i])
 {
 printf("strings are different\n");
 exit(0);
